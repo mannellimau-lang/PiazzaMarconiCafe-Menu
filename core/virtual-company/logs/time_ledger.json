@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:58:40.491Z",
+  "lastUpdated": "2026-11-30T20:52:09.250Z",
   "agents": {
     "1": {
       "name": "Social & Content Director",
@@ -7,21 +7,23 @@
       "accumulatedMinutes": 55,
       "dailyQuota": 60,
       "logs": [
+        "[8:34:50 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:43:27 PM] [!] Error: 504 Deadline Exceeded...",
         "[4:26:35 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[5:42:38 PM] [SUCCESS] Completed with gemini-3.5-flash.",
-        "[6:02:24 PM] [SUCCESS] Completed with gemini-3.5-flash.",
-        "[6:14:32 PM] [SUCCESS] Completed with gemini-3.5-flash."
+        "[6:02:24 PM] [SUCCESS] Completed with gemini-3.5-flash."
       ],
       "problemsFound": [
-        "Execution Error: 504 Deadline Exceeded"
+        "Analytics tracking pipeline is offline due to a missing credentials file, preventing live tracking of social-to-web referral conversions.",
+        "Lack of active traffic data hinders the evaluation of social content performance, engagement trends, and aesthetic appeal."
       ],
       "solutionsProposed": [
-        "Check python logic or API status"
+        "Re-authenticate and restore the Google Analytics credentials file to resume data ingestion and performance tracking.",
+        "Execute a visual content push featuring trackable UTM links to baseline user conversion once analytics access is restored."
       ],
-      "status": "Failure",
+      "status": "Success",
       "modelUsed": "gemini-3.5-flash",
-      "stderr": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.\n  warnings.warn(message, FutureWarning)\n/home/runner/work/PiazzaMarconiCafe-Menu/PiazzaMarconiCafe-Menu/core/virtual-company/agents/python_brains/agent_1_social_content.py:10: FutureWarning: \n\nAll support for the `google.generativeai` package has ended. It will no longer be receiving \nupdates or bug fixes. Please switch to the `google.genai` package as soon as possible.\nSee README for more details:\n\nhttps://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md\n\n  import google.generativeai as genai\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.analytics.data_v1beta once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.analytics.data_v1beta past that date.\n  warnings.warn(message, FutureWarning)\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/grpc_helpers.py\", line 55, in error_remapped_callable\n    return callable_(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/grpc/_interceptor.py\", line 276, in __call__\n    response, ignored_call = self._with_call(\n                             ^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/grpc/_interceptor.py\", line 331, in _with_call\n    return call.result(), call\n           ^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/grpc/_channel.py\", line 447, in result\n    raise self\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/grpc/_interceptor.py\", line 314, in continuation\n    response, call = self._thunk(new_method).with_call(\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/grpc/_channel.py\", line 1182, in with_call\n    return _end_unary_response_blocking(state, call, True, None)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/grpc/_channel.py\", line 999, in _end_unary_response_blocking\n    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ngrpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.DEADLINE_EXCEEDED\n\tdetails = \"Deadline Exceeded\"\n\tdebug_error_string = \"DEADLINE_EXCEEDED:Deadline Exceeded\"\n>\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/PiazzaMarconiCafe-Menu/PiazzaMarconiCafe-Menu/core/virtual-company/agents/python_brains/agent_1_social_content.py\", line 54, in run_agent\n    response = model.generate_content(\n               ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/generativeai/generative_models.py\", line 331, in generate_content\n    response = self._client.generate_content(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py\", line 835, in generate_content\n    response = rpc(\n               ^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/gapic_v1/method.py\", line 128, in __call__\n    return wrapped_func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/retry/retry_unary.py\", line 295, in retry_wrapped_func\n    return retry_target(\n           ^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/retry/retry_unary.py\", line 157, in retry_target\n    next_sleep = _retry_error_helper(\n                 ^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/retry/retry_base.py\", line 215, in _retry_error_helper\n    raise final_exc from source_exc\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/retry/retry_unary.py\", line 148, in retry_target\n    result = target()\n             ^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/timeout.py\", line 130, in func_with_timeout\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/grpc_helpers.py\", line 57, in error_remapped_callable\n    raise exceptions.from_grpc_error(exc) from exc\ngoogle.api_core.exceptions.DeadlineExceeded: 504 Deadline Exceeded\n"
+      "stderr": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.\n  warnings.warn(message, FutureWarning)\n/home/runner/work/PiazzaMarconiCafe-Menu/PiazzaMarconiCafe-Menu/core/virtual-company/agents/python_brains/agent_1_social_content.py:10: FutureWarning: \n\nAll support for the `google.generativeai` package has ended. It will no longer be receiving \nupdates or bug fixes. Please switch to the `google.genai` package as soon as possible.\nSee README for more details:\n\nhttps://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md\n\n  import google.generativeai as genai\n/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.analytics.data_v1beta once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.analytics.data_v1beta past that date.\n  warnings.warn(message, FutureWarning)\n"
     },
     "2": {
       "name": "Market Intelligence & SEO Analyst",
@@ -29,19 +31,19 @@
       "accumulatedMinutes": 55,
       "dailyQuota": 60,
       "logs": [
+        "[8:39:08 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:44:47 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:27:44 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[5:44:50 PM] [SUCCESS] Completed with gemini-3.5-flash.",
-        "[6:03:47 PM] [SUCCESS] Completed with gemini-3.5-flash.",
-        "[6:15:57 PM] [SUCCESS] Completed with gemini-3.5-flash."
+        "[6:03:47 PM] [SUCCESS] Completed with gemini-3.5-flash."
       ],
       "problemsFound": [
-        "Inability to track local SEO performance and Google Maps traffic due to missing Google My Business API credentials.",
-        "Lack of website analytics data preventing the tracking of customer search trends and digital engagement in Caltanissetta."
+        "Inability to track local search performance and Google Maps traffic due to missing Google API credentials.",
+        "Lack of data integration preventing market intelligence and competitive pricing analysis in Caltanissetta."
       ],
       "solutionsProposed": [
-        "Restore API access by deploying the valid google_credentials.json file for Google My Business tracking.",
-        "Re-establish Google Analytics 4 integration to monitor menu page views, local search conversions, and online traffic patterns."
+        "Restore the google_credentials.json authentication file to re-enable Google My Business and Analytics data pipelines.",
+        "Implement automated tracking for local Caltanissetta search keywords and competitor pricing once API connections are restored."
       ],
       "status": "Success",
       "modelUsed": "gemini-3.5-flash",
@@ -53,19 +55,19 @@
       "accumulatedMinutes": 55,
       "dailyQuota": 60,
       "logs": [
+        "[8:41:42 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:46:04 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:28:53 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[5:47:52 PM] [SUCCESS] Completed with gemini-3.5-flash.",
-        "[6:07:53 PM] [SUCCESS] Completed with gemini-2.5-flash.",
-        "[6:17:32 PM] [SUCCESS] Completed with gemini-3.5-flash."
+        "[6:07:53 PM] [SUCCESS] Completed with gemini-2.5-flash."
       ],
       "problemsFound": [
-        "Cookie consent banner lacks an explicit 'Reject All' button on the primary layer, violating GDPR and Italian Data Protection Authority (Garante) guidelines.",
-        "The reservation calendar widget lacks WCAG 2.1 AA accessibility features, including proper contrast ratios and ARIA attributes for screen readers."
+        "Cookie consent banner lacks a one-click Reject All button and granular consent controls required by GDPR and Italian Garante guidelines.",
+        "Reservation workflow forces mandatory account registration creating high UX friction and missing inline privacy disclosures."
       ],
       "solutionsProposed": [
-        "Redesign the cookie banner UI to display 'Accept All' and 'Reject All' buttons with equal visual prominence alongside a granular preferences link.",
-        "Implement WCAG-compliant high-contrast color schemes and ARIA keyboard navigation for the digital table booking system."
+        "Update cookie consent UI to feature equally prominent Accept and Reject buttons along with accessible preferences management.",
+        "Introduce guest checkout for table bookings paired with a concise inline micro-privacy notice and optional newsletter consent checkbox."
       ],
       "status": "Success",
       "modelUsed": "gemini-3.5-flash",
@@ -77,19 +79,19 @@
       "accumulatedMinutes": 55,
       "dailyQuota": 60,
       "logs": [
+        "[8:43:52 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:51:10 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:30:01 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[5:49:34 PM] [SUCCESS] Completed with gemini-2.5-flash.",
-        "[6:09:07 PM] [SUCCESS] Completed with gemini-2.5-flash.",
-        "[6:19:05 PM] [SUCCESS] Completed with gemini-3.5-flash."
+        "[6:09:07 PM] [SUCCESS] Completed with gemini-2.5-flash."
       ],
       "problemsFound": [
-        "Analytics data pipeline failure due to missing google_credentials.json file preventing web traffic and online conversion tracking.",
-        "Lack of visibility into digital performance metrics makes it impossible to isolate underperforming product categories or peak visitor hours."
+        "Analytics data feed is offline due to a missing Google API credentials file, blocking real-time traffic analysis.",
+        "Inability to evaluate current digital marketing ROI and identify underperforming web conversion channels."
       ],
       "solutionsProposed": [
-        "Restore API authentication by uploading valid Google Analytics credentials to re-establish automated performance data tracking.",
-        "Launch an in-cafe QR-code loyalty campaign offering a 10% espresso discount to manually capture customer traffic trends while digital analytics are restored."
+        "Restore Google Analytics credentials to re-enable automated daily metrics tracking and traffic attribution.",
+        "Launch a targeted local Instagram promotion paired with QR-code table flyers to capture foot-traffic metrics manually until API access is restored."
       ],
       "status": "Success",
       "modelUsed": "gemini-3.5-flash",
@@ -101,19 +103,19 @@
       "accumulatedMinutes": 55,
       "dailyQuota": 60,
       "logs": [
+        "[8:47:39 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:52:27 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:31:10 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[5:54:24 PM] [SUCCESS] Completed with gemini-3.5-flash.",
-        "[6:10:27 PM] [SUCCESS] Completed with gemini-2.5-flash.",
-        "[6:20:48 PM] [SUCCESS] Completed with gemini-3.5-flash."
+        "[6:10:27 PM] [SUCCESS] Completed with gemini-2.5-flash."
       ],
       "problemsFound": [
-        "High context-switching between urgent ad-hoc tasks and planned sprint goals is causing team burnout and reducing overall delivery momentum.",
-        "Lack of post-deployment visibility leaves team members feeling disconnected from the tangible user value generated by their releases."
+        "Context switching caused by fragmented communication channels and manual release handoffs leads to developer burnout.",
+        "Lack of visible recognition for incremental wins creates a disconnect between rapid shipping goals and team morale."
       ],
       "solutionsProposed": [
-        "Establish a rotating daily shield role to absorb incoming operational friction and protect dedicated uninterrupted flow-state hours for the rest of the team.",
-        "Automate a weekly release celebration digest in Slack that spotlights completed assets, highlights positive user metrics, and acknowledges individual contributions."
+        "Implement automated release notifications and streamlined async check-ins to eliminate friction and meeting fatigue.",
+        "Establish a weekly Shout-Out and Demos ritual to celebrate micro-wins and align team motivation with continuous delivery goals."
       ],
       "status": "Success",
       "modelUsed": "gemini-3.5-flash",
@@ -125,19 +127,19 @@
       "accumulatedMinutes": 55,
       "dailyQuota": 60,
       "logs": [
+        "[8:52:09 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:58:40 PM] [SUCCESS] Completed with gemini-3.5-flash.",
         "[4:40:36 PM] [SUCCESS] Completed with gemini-2.5-flash.",
         "[5:56:27 PM] [SUCCESS] Completed with gemini-3.5-flash.",
-        "[6:12:35 PM] [SUCCESS] Completed with gemini-3.5-flash.",
-        "[6:22:16 PM] [SUCCESS] Completed with gemini-3.5-flash."
+        "[6:12:35 PM] [SUCCESS] Completed with gemini-3.5-flash."
       ],
       "problemsFound": [
-        "Supply chain delays and rising ingredient costs are threatening margin targets for core espresso and bakery items.",
-        "Inconsistent peak-hour staffing coverage is causing bottlenecked service times and reduced customer satisfaction scores."
+        "Supply chain delays on imported Italian coffee beans are threatening weekend service capacity and driving up procurement costs.",
+        "Communication friction between front-of-house staff and kitchen leads during peak hours is causing unacceptable delays in order fulfillment times."
       ],
       "solutionsProposed": [
-        "Establish fixed-rate pricing agreements with local dairy and coffee distributors to protect gross margins.",
-        "Authorize cross-departmental scheduling flexibility and shift incentives to reinforce morning rush coverage."
+        "Authorize a temporary partnership with a premium local roaster while negotiating expedited shipping terms with primary suppliers.",
+        "Mandate the deployment of a synchronized Kitchen Display System (KDS) and instruct Operations to re-align floor shift schedules for peak lunch hours."
       ],
       "status": "Success",
       "modelUsed": "gemini-3.5-flash",
